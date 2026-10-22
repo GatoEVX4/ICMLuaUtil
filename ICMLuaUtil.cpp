@@ -53,7 +53,6 @@ static void MyWcsCpy(wchar_t* dest, size_t destSize, const wchar_t* src) {
     dest[i] = L'\0';
 }
 
-//key: m4a1_dev4
 //usage: m4a1_dev4 executable_path working dir arguments 
 int wmain(int argc, wchar_t* argv[]) 
 {
